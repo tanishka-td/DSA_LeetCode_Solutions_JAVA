@@ -1,4 +1,4 @@
-lass Solution {
+class Solution {
     public int trap(int[] height) {
         Deque<Integer> stack = new ArrayDeque<>();;
         int ans = 0;
